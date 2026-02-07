@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+:root {
+  color-scheme: light;
+  --canvas: #f1f3f7;
+  --panel: #ffffff;
+  --stroke: #e2e8f0;
+  --ink: #0f172a;
+  --muted: #64748b;
+  --accent: #3b82f6;
+  --accent-2: #22c55e;
+  --font-sans: var(--font-plus);
+  --font-display: var(--font-space);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--canvas);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display), system-ui, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.2);
+}
+
+@layer utilities {
+  .bg-grid {
+    background-image: none;
+  }
+
+  .bg-orb {
+    background: none;
+  }
+
+  .text-muted {
+    color: var(--muted);
+  }
+}
